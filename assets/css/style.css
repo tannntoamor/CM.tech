@@ -1,0 +1,112 @@
+body {
+  padding-top: 70px;
+}
+
+h1 {
+  font-family: "orbitron", sans-serif;
+}
+
+h2 {
+  font-family: "montserrat", sans-serif;
+  font-weight: 600;
+}
+
+h3 {
+  font-family: "myriad-variable", sans-serif;
+}
+
+.navbar {
+  font-family: "orbitron", sans-serif;
+}
+
+.contacto-box {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.contacto-titulo {
+  font-size: 2rem; /* podés poner 4rem si querés más grande */
+  font-family: "orbitron", sans-serif; /* si ya la cargaste desde Adobe Fonts */
+  text-transform: uppercase; /* opcional */
+  letter-spacing: 1px; /* opcional, separa las letras */
+}
+
+.servicios-titulo {
+  font-size: 2rem;
+  font-family: "orbitron", sans-serif;
+}
+
+.recom-titulo {
+  font-size: 2rem;
+  font-family: "orbitron", sans-serif;
+}
+
+.lista {
+  padding-left: 1rem;
+  list-style: none; /* ocultamos los puntos */
+  line-height: 1.6;
+  font-size: 25px;
+}
+.descripcion-profesional {
+  font-family: "montserrat", sans-serif;
+  font-size: 25px;
+  text-align: center;
+}
+
+.img-carrusel {
+  max-height: 400px;
+  object-fit: cover;
+  width: 100%;
+}
+
+#inicio {
+  scroll-margin-top: 80px; /* o el alto real de tu navbar */
+}
+#recomendaciones .card {
+  border-left: 4px solid #7cfcd9; /* o el color que uses */
+  border-radius: 10px;
+  background-color: #f8f9fa;
+}
+#servicios .card {
+  border-left: 4px solid #0d6efd; /* Podés cambiarlo por el color que estés usando */
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  align-items: center;
+  text-align: center;
+}
+.servicios-titulo {
+  font-size: 2rem;
+  font-family: "orbitron", sans-serif;
+}
+.hero {
+  background-image: url("assets/img/header-fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero {
+    background-image: url("assets/img/header-fondo-cel.jpg");
+    height: 600px;
+  }
+}
+.hero-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 800px; /* opcional si querés limitar en desktop */
+  object-fit: cover; /* si querés que se recorte bien */
+}
